@@ -15,6 +15,11 @@ html > body > header {
   width: 100%;
   min-width: 320px;
   background-color: white;
+  //weihnachtsspezial
+  background-image: url("/images/winterbanner.png");
+  background-repeat: no-repeat;
+  background-position: 420px 30px;
+  background-size: contain;
 }
 
 .header_box {
