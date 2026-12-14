@@ -16,6 +16,7 @@
   <xsl:param name="MIR.CustomLayout.CSS" select="''" />
   <xsl:param name="MIR.CustomLayout.JS" select="''" />
   <xsl:param name="MIR.Layout.Theme" />
+  <xsl:param name="MIR.Maintenance.File" />
 
   <xsl:variable name="PageTitle" select="/*/@title" />
 
@@ -70,6 +71,16 @@
         <section>
           <div class="container" id="page">
             <div id="main_content">
+              <xsl:if test="string-length($MIR.Maintenance.File) &gt; 0">
+                <xsl:variable name="maintenance" select="document(concat('notnull:file:', $MIR.Maintenance.File))"/>
+                <xsl:if test="string-length($maintenance/message) &gt; 0">
+                  <div class="maintenance">
+                    <div class="maintenance__content alert alert-warning" role="alert">
+                      <xsl:value-of select="$maintenance/message"/>
+                    </div>
+                  </div>
+                </xsl:if>
+              </xsl:if>
               <xsl:call-template name="print.writeProtectionMessage" />
               <xsl:call-template name="print.statusMessage" />
 
