@@ -14,6 +14,7 @@ html {
 
 #page {
   padding-top: 10rem;
+  padding-top: 15rem; // maintenance banner workaround
 }
 
 /* *********************** feedback ************************ */
@@ -305,6 +306,7 @@ a.readmore {
   // add/overwrite styles for responsive level lg and lower
   #page {
     padding-top: 12rem;
+    padding-top: 17rem; // maintenance banner workaround
   }
 }
 
@@ -326,6 +328,7 @@ a.readmore {
   }
   #page {
     padding-top: 3rem;
+    padding-top: 8rem; // maintenance banner workaround
   }
   .back-to-top {
     right: 2px;
